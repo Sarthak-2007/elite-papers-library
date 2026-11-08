@@ -1,10 +1,10 @@
 [
  {
-  "t": "Leader DLP \u00b7 19-07-2026 \u00b7 0999DMD363104260002",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader DLP · 19-07-2026 · 0999DMD363104260002",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -17,11 +17,11 @@
   "h": "b"
  },
  {
-  "t": "Leader DLP \u00b7 16-08-2026 \u00b7 0999DMD363104260004",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader DLP · 16-08-2026 · 0999DMD363104260004",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "C",
@@ -34,11 +34,11 @@
   "h": "b"
  },
  {
-  "t": "Leader DLP \u00b7 30-08-2026 \u00b7 0999DMD363104260005",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader DLP · 30-08-2026 · 0999DMD363104260005",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -51,11 +51,11 @@
   "h": "b"
  },
  {
-  "t": "Leader DLP Minor Test-05 \u00b7 13-09-2026 \u00b7 0999DMD363104260006",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader DLP Minor Test-05 · 13-09-2026 · 0999DMD363104260006",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "C",
@@ -68,11 +68,11 @@
   "h": "b"
  },
  {
-  "t": "Leader DLP \u00b7 04-10-2026 \u00b7 0999DMD363104260008",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader DLP · 04-10-2026 · 0999DMD363104260008",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -85,7 +85,7 @@
   "h": "b"
  },
  {
-  "t": "Achiever DLP Minor Test-2 \u00b7 04-10-2026 \u00b7 0999DMD363166260002",
+  "t": "Achiever DLP Minor Test-2 · 04-10-2026 · 0999DMD363166260002",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -102,7 +102,7 @@
   "h": "b"
  },
  {
-  "t": "Major Plan-B \u00b7 25-03-2026 \u00b7 1001CMD303033250052",
+  "t": "Major Plan-B · 25-03-2026 · 1001CMD303033250052",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -119,7 +119,7 @@
   "h": "b"
  },
  {
-  "t": "Major Plan-A \u00b7 21-02-2026 \u00b7 1001CMD303052250097",
+  "t": "Major Plan-A · 21-02-2026 · 1001CMD303052250097",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -136,7 +136,7 @@
   "h": "b"
  },
  {
-  "t": "Major Plan-A \u00b7 26-02-2026 \u00b7 1001CMD303052250098",
+  "t": "Major Plan-A · 26-02-2026 · 1001CMD303052250098",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -153,7 +153,7 @@
   "h": "b"
  },
  {
-  "t": "Major Test-11 (Plan-A) \u00b7 05-04-2026 \u00b7 1001CMD303052250106",
+  "t": "Major Test-11 (Plan-A) · 05-04-2026 · 1001CMD303052250106",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -170,7 +170,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 05-07-2026 \u00b7 1015CMD303005260004",
+  "t": "SRG · 05-07-2026 · 1015CMD303005260004",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -187,7 +187,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 26-07-2026 \u00b7 1015CMD303005260006",
+  "t": "SRG · 26-07-2026 · 1015CMD303005260006",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -204,7 +204,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 23-08-2026 \u00b7 1015CMD303005260015",
+  "t": "SRG · 23-08-2026 · 1015CMD303005260015",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -221,7 +221,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 20-02-2026 \u00b7 1016CMD303031250048",
+  "t": "SRG Major · 20-02-2026 · 1016CMD303031250048",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -238,7 +238,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 25-02-2026 \u00b7 1016CMD303031250049",
+  "t": "SRG Major · 25-02-2026 · 1016CMD303031250049",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -255,7 +255,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 02-03-2026 \u00b7 1016CMD303031250050",
+  "t": "SRG Major · 02-03-2026 · 1016CMD303031250050",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -272,7 +272,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 07-03-2026 \u00b7 1016CMD303031250051",
+  "t": "SRG Major · 07-03-2026 · 1016CMD303031250051",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -289,7 +289,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 12-03-2026 \u00b7 1016CMD303031250052",
+  "t": "SRG Major · 12-03-2026 · 1016CMD303031250052",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -306,7 +306,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 17-03-2026 \u00b7 1016CMD303031250053",
+  "t": "SRG Major · 17-03-2026 · 1016CMD303031250053",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -323,7 +323,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 21-03-2026 \u00b7 1016CMD303031250054",
+  "t": "SRG Major · 21-03-2026 · 1016CMD303031250054",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -340,7 +340,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 25-03-2026 \u00b7 1016CMD303031250055",
+  "t": "SRG Major · 25-03-2026 · 1016CMD303031250055",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -357,7 +357,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 31-03-2026 \u00b7 1016CMD303031250056",
+  "t": "SRG Major · 31-03-2026 · 1016CMD303031250056",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -374,7 +374,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 04-04-2026 \u00b7 1016CMD303031250057",
+  "t": "SRG Major · 04-04-2026 · 1016CMD303031250057",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -391,7 +391,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 08-04-2026 \u00b7 1016CMD303031250058",
+  "t": "SRG Major · 08-04-2026 · 1016CMD303031250058",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -408,7 +408,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 11-04-2026 \u00b7 1016CMD303031250059",
+  "t": "SRG Major · 11-04-2026 · 1016CMD303031250059",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -425,7 +425,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 15-04-2026 \u00b7 1016CMD303031250060",
+  "t": "SRG Major · 15-04-2026 · 1016CMD303031250060",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -442,7 +442,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 18-04-2026 \u00b7 1016CMD303031250061",
+  "t": "SRG Major · 18-04-2026 · 1016CMD303031250061",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -459,7 +459,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Major \u00b7 21-04-2026 \u00b7 1016CMD303031250062",
+  "t": "SRG Major · 21-04-2026 · 1016CMD303031250062",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -476,7 +476,7 @@
   "h": "b"
  },
  {
-  "t": "MAAV Minor-3 \u00b7 12-09-2026 \u00b7 1016CMD303085260006",
+  "t": "MAAV Minor-3 · 12-09-2026 · 1016CMD303085260006",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -493,7 +493,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 06-09-2026 \u00b7 1016CMD303086260010",
+  "t": "SRG · 06-09-2026 · 1016CMD303086260010",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -510,7 +510,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 20-09-2026 \u00b7 1016CMD303086261001",
+  "t": "SRG · 20-09-2026 · 1016CMD303086261001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -527,7 +527,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 06-09-2026 \u00b7 1016CMD303281260002",
+  "t": "SRG · 06-09-2026 · 1016CMD303281260002",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -544,7 +544,7 @@
   "h": "b"
  },
  {
-  "t": "Fun Test Phase 4 Sibling Set \u00b7 11-10-2026 \u00b7 1016CMD303583261012",
+  "t": "Fun Test Phase 4 Sibling Set · 11-10-2026 · 1016CMD303583261012",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -561,11 +561,11 @@
   "h": "b"
  },
  {
-  "t": "Leader DLP \u00b7 02-08-2026 \u00b7 1103CMD303031260017",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader DLP · 02-08-2026 · 1103CMD303031260017",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "C",
@@ -748,7 +748,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 30-09-2026 \u00b7 2021CMD303021261001",
+  "t": "SRG · 30-09-2026 · 2021CMD303021261001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -765,7 +765,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 26-07-2026 \u00b7 9610WMD806003260001",
+  "t": "SRG · 26-07-2026 · 9610WMD806003260001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -782,7 +782,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 09-08-2026 \u00b7 9610ZMD803432260001",
+  "t": "SRG · 09-08-2026 · 9610ZMD803432260001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -799,7 +799,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 23-08-2026 \u00b7 9610ZMD803432260002",
+  "t": "SRG · 23-08-2026 · 9610ZMD803432260002",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -816,7 +816,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 06-09-2026 \u00b7 9610ZMD803432260003",
+  "t": "SRG · 06-09-2026 · 9610ZMD803432260003",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -833,7 +833,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u00b7 04-10-2026 \u00b7 9610ZMD803432260005",
+  "t": "SRG · 04-10-2026 · 9610ZMD803432260005",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -850,7 +850,7 @@
   "h": "b"
  },
  {
-  "t": "AC & EM Waves \u2014 NTA/Accuracy Test 13 (SRG tag)",
+  "t": "AC & EM Waves — NTA/Accuracy Test 13 (SRG tag)",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1094,7 +1094,7 @@
   "h": "b"
  },
  {
-  "t": "DLP Major 09 \u0939\u093f\u0902\u0926\u0940 \u092e\u0940\u0921\u093f\u092f\u092e",
+  "t": "DLP Major 09 हिंदी मीडियम",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1501,10 +1501,10 @@
  },
  {
   "t": "Leader DLP Minor Test 01",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1518,10 +1518,10 @@
  },
  {
   "t": "Leader DLP Minor Test-03",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1535,10 +1535,10 @@
  },
  {
   "t": "Leader Dlp Phase - 3 OTLS Test",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1552,10 +1552,10 @@
  },
  {
   "t": "Leader DLP Review Test 01",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1569,10 +1569,10 @@
  },
  {
   "t": "Leader DLP Semi Major 01",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1586,10 +1586,10 @@
  },
  {
   "t": "Leader Minor Test 5 { 13-09-2026 }",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1603,10 +1603,10 @@
  },
  {
   "t": "Leader Phase - 2 Test { 30-08-2027 }",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1620,10 +1620,10 @@
  },
  {
   "t": "Leader Phase 2 Test { 13-09-2026 }",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1637,10 +1637,10 @@
  },
  {
   "t": "Leader Test Phase 2 { 16-08-2027 }",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -1829,7 +1829,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 03 Plan -B",
+  "t": "MAJOR TEST ➪ 03 Plan -B",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1846,7 +1846,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 04 Plan - C",
+  "t": "MAJOR TEST ➪ 04 Plan - C",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1863,7 +1863,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 05 Plan - C",
+  "t": "MAJOR TEST ➪ 05 Plan - C",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1880,7 +1880,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 06 Plan - C",
+  "t": "MAJOR TEST ➪ 06 Plan - C",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1897,7 +1897,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 07 Plan - B",
+  "t": "MAJOR TEST ➪ 07 Plan - B",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1914,7 +1914,7 @@
   "h": "b"
  },
  {
-  "t": "Major Test \u27aa 07 Plan - B Hindi Medium",
+  "t": "Major Test ➪ 07 Plan - B Hindi Medium",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1931,7 +1931,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 07 Plan - C",
+  "t": "MAJOR TEST ➪ 07 Plan - C",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1948,7 +1948,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 08 Plan - B",
+  "t": "MAJOR TEST ➪ 08 Plan - B",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1965,7 +1965,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 08 Plan - C",
+  "t": "MAJOR TEST ➪ 08 Plan - C",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1982,7 +1982,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 09 Plan - B",
+  "t": "MAJOR TEST ➪ 09 Plan - B",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -1999,7 +1999,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 09 Plan - C",
+  "t": "MAJOR TEST ➪ 09 Plan - C",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2016,7 +2016,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 10 Plan - A",
+  "t": "MAJOR TEST ➪ 10 Plan - A",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2033,7 +2033,7 @@
   "h": "b"
  },
  {
-  "t": "Major Test \u27aa 10 Plan - A Hindi Medium",
+  "t": "Major Test ➪ 10 Plan - A Hindi Medium",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2050,7 +2050,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 12 Plan - A",
+  "t": "MAJOR TEST ➪ 12 Plan - A",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2067,7 +2067,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 13 Plan - A",
+  "t": "MAJOR TEST ➪ 13 Plan - A",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2084,7 +2084,7 @@
   "h": "b"
  },
  {
-  "t": "MAJOR TEST \u27aa 14 Plan - A",
+  "t": "MAJOR TEST ➪ 14 Plan - A",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2301,10 +2301,10 @@
  },
  {
   "t": "NEET Leader",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -2335,10 +2335,10 @@
  },
  {
   "t": "NEET-Leader Phase - 11to14 Minor Test - 1 09.09.2026 Q.P.",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -2703,7 +2703,7 @@
   "h": "b"
  },
  {
-  "t": "Solution (1) 260329 195435 \u2014 0000CMD303031250007",
+  "t": "Solution (1) 260329 195435 — 0000CMD303031250007",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2720,7 +2720,7 @@
   "h": "b"
  },
  {
-  "t": "Solution (15) 251116 213344 \u2014 1001CMD303056250071",
+  "t": "Solution (15) 251116 213344 — 1001CMD303056250071",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2737,7 +2737,7 @@
   "h": "b"
  },
  {
-  "t": "Solution (16) 251125 173729 \u2014 1015CMD303057250043",
+  "t": "Solution (16) 251125 173729 — 1015CMD303057250043",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2754,7 +2754,7 @@
   "h": "b"
  },
  {
-  "t": "Solution (25) 251228 184327 \u2014 1015CMD303057250059",
+  "t": "Solution (25) 251228 184327 — 1015CMD303057250059",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2771,7 +2771,7 @@
   "h": "b"
  },
  {
-  "t": "Solution (3) 260905 215733 \u2014 1001CMD303055260003",
+  "t": "Solution (3) 260905 215733 — 1001CMD303055260003",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2788,7 +2788,7 @@
   "h": "b"
  },
  {
-  "t": "Solution 260830 122728 \u2014 1015CMD303283260001",
+  "t": "Solution 260830 122728 — 1015CMD303283260001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -2805,7 +2805,7 @@
   "h": "b"
  },
  {
-  "t": "Solution 260905 215559 \u2014 1001CMD303055260007",
+  "t": "Solution 260905 215559 — 1001CMD303055260007",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -3604,7 +3604,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test \u2014 27-09-2026 (2331CMD303038261001)",
+  "t": "SRG Test — 27-09-2026 (2331CMD303038261001)",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -3621,7 +3621,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u2014 Paper",
+  "t": "SRG — Paper",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -3638,7 +3638,7 @@
   "h": "b"
  },
  {
-  "t": "SRG \u2014 Paper",
+  "t": "SRG — Paper",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -3996,7 +3996,7 @@
   "h": "b"
  },
  {
-  "t": "\u2022 Test ID : 232",
+  "t": "• Test ID : 232",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -4019,7 +4019,7 @@
   "h": "b"
  },
  {
-  "t": "\u2022 Test ID : 240",
+  "t": "• Test ID : 240",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -4070,7 +4070,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS OMT-1 Code-A (26-03-2023) \u2014 Paper + Answers & Hints",
+  "t": "AIATS OMT-1 Code-A (26-03-2023) — Paper + Answers & Hints",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -4087,7 +4087,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS Plus Phase-2 \u2014 programme overview",
+  "t": "AIATS Plus Phase-2 — programme overview",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -4189,7 +4189,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS Test-3 Code-D \u2014 full paper",
+  "t": "AIATS Test-3 Code-D — full paper",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -4206,7 +4206,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS \u2014 Paper",
+  "t": "AIATS — Paper",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -5328,7 +5328,7 @@
   "h": "a"
  },
  {
-  "t": "Fortnightly Test for NEET-2027 (XII Passed, Phase 5) FT-01E \u2014 Code E (14-10-2026)",
+  "t": "Fortnightly Test for NEET-2027 (XII Passed, Phase 5) FT-01E — Code E (14-10-2026)",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -5965,7 +5965,7 @@
   "h": "a"
  },
  {
-  "t": "NBTS 2023-24 Test-02 Code-A \u2014 Biology",
+  "t": "NBTS 2023-24 Test-02 Code-A — Biology",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -7901,7 +7901,7 @@
   "h": "a"
  },
  {
-  "t": "NBTS-2026 Online \u2014 official schedule",
+  "t": "NBTS-2026 Online — official schedule",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -7986,7 +7986,7 @@
   "h": "a"
  },
  {
-  "t": "Practice Test for AIATS-01 (RM) \u2014 Hindi & English (18-10-2026)",
+  "t": "Practice Test for AIATS-01 (RM) — Hindi & English (18-10-2026)",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -8026,7 +8026,7 @@
   "h": "a"
  },
  {
-  "t": "Practice Test-1 RM Code E (Online) \u2014 25-10-2026",
+  "t": "Practice Test-1 RM Code E (Online) — 25-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -8049,7 +8049,7 @@
   "h": "a"
  },
  {
-  "t": "Practice Test-1 RM Phase 5 \u2014 with Answer Key",
+  "t": "Practice Test-1 RM Phase 5 — with Answer Key",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -8353,7 +8353,7 @@
    },
    {
     "f": "ft-03c-rm-p3-23-09-2026-sol-167b73c5.pdf",
-    "label": "Solution \u00b7 print 2",
+    "label": "Solution · print 2",
     "h": "a"
    }
   ],
@@ -8667,7 +8667,7 @@
   "h": "a"
  },
  {
-  "t": "SMARTS for AIATS-06 \u2014 error sheet",
+  "t": "SMARTS for AIATS-06 — error sheet",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -9268,7 +9268,7 @@
   "h": "b"
  },
  {
-  "t": "GT-10 (NEET-2019 pattern) \u2014 full paper",
+  "t": "GT-10 (NEET-2019 pattern) — full paper",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9285,7 +9285,7 @@
   "h": "b"
  },
  {
-  "t": "GT-14 (24-07-2020) \u2014 Outgoing SRS + Longterm",
+  "t": "GT-14 (24-07-2020) — Outgoing SRS + Longterm",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9302,7 +9302,7 @@
   "h": "b"
  },
  {
-  "t": "M2 MPL Statewide GT-I (23-04-2025) \u2014 180 Qs",
+  "t": "M2 MPL Statewide GT-I (23-04-2025) — 180 Qs",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9422,7 +9422,7 @@
   "h": "b"
  },
  {
-  "t": "SR AIIMS S60 GT-4 Botany (23-01-2020) \u2014 full paper",
+  "t": "SR AIIMS S60 GT-4 Botany (23-01-2020) — full paper",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9439,7 +9439,7 @@
   "h": "b"
  },
  {
-  "t": "SR AIIMS S60 GT-5 Botany (25-01-2020) \u2014 full paper",
+  "t": "SR AIIMS S60 GT-5 Botany (25-01-2020) — full paper",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9456,7 +9456,7 @@
   "h": "b"
  },
  {
-  "t": "SR Elite AIIMS GT \u2014 key + full paper (21-05-2020)",
+  "t": "SR Elite AIIMS GT — key + full paper (21-05-2020)",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9547,7 +9547,7 @@
   "h": "a"
  },
  {
-  "t": "SR Elite GT-02 (09-01-2025) \u2014 Set 1&2 / S60 / MPL",
+  "t": "SR Elite GT-02 (09-01-2025) — Set 1&2 / S60 / MPL",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9581,7 +9581,7 @@
   "h": "a"
  },
  {
-  "t": "SR Elite GT-04 (20-01-2025) \u2014 Set-II & S60",
+  "t": "SR Elite GT-04 (20-01-2025) — Set-II & S60",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9598,7 +9598,7 @@
   "h": "b"
  },
  {
-  "t": "SR Elite GT-1 (10-01-2020) \u2014 AIIMS S60 / MPL",
+  "t": "SR Elite GT-1 (10-01-2020) — AIIMS S60 / MPL",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9615,7 +9615,7 @@
   "h": "b"
  },
  {
-  "t": "SR Elite GT-1 (25-01-2020) \u2014 Biology section",
+  "t": "SR Elite GT-1 (25-01-2020) — Biology section",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9632,7 +9632,7 @@
   "h": "a"
  },
  {
-  "t": "SR Elite GT-3 Botany (21-01-2020) \u2014 full paper",
+  "t": "SR Elite GT-3 Botany (21-01-2020) — full paper",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9700,7 +9700,7 @@
   "h": "b"
  },
  {
-  "t": "SR Elite GT-7 (03-02-2019) \u2014 Biology section",
+  "t": "SR Elite GT-7 (03-02-2019) — Biology section",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9717,7 +9717,7 @@
   "h": "b"
  },
  {
-  "t": "SR Elite GT-7 (03-02-2020) \u2014 S60 / MPL / Medicon",
+  "t": "SR Elite GT-7 (03-02-2020) — S60 / MPL / Medicon",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9808,7 +9808,7 @@
   "h": "a"
  },
  {
-  "t": "SR Elite Part Test-4 (22-01-2020) \u2014 180 Qs",
+  "t": "SR Elite Part Test-4 (22-01-2020) — 180 Qs",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -9888,7 +9888,7 @@
   "h": "a"
  },
  {
-  "t": "SR.S+Longterm GT-19 \u2014 Bot+Zoo (2019/20)",
+  "t": "SR.S+Longterm GT-19 — Bot+Zoo (2019/20)",
   "s": "sr-elite",
   "sname": "SR Elite",
   "sshort": "SE",
@@ -10013,7 +10013,7 @@
   "h": "b"
  },
  {
-  "t": "ARBTS Test-11 Code-A \u2014 full QP (12-06-2020)",
+  "t": "ARBTS Test-11 Code-A — full QP (12-06-2020)",
   "s": "arbts",
   "sname": "ARBTS",
   "sshort": "ARB",
@@ -10030,7 +10030,7 @@
   "h": "b"
  },
  {
-  "t": "ARBTS Test-7 Code-A \u2014 full QP (27-05-2020)",
+  "t": "ARBTS Test-7 Code-A — full QP (27-05-2020)",
   "s": "arbts",
   "sname": "ARBTS",
   "sshort": "ARB",
@@ -10064,7 +10064,7 @@
   "h": "b"
  },
  {
-  "t": "Rank Booster 2020 \u2014 schedule",
+  "t": "Rank Booster 2020 — schedule",
   "s": "arbts",
   "sname": "ARBTS",
   "sshort": "ARB",
@@ -10149,7 +10149,7 @@
   "h": "b"
  },
  {
-  "t": "RBTS SET-02 \u2014 Self Evaluation Test (08-04-2021)",
+  "t": "RBTS SET-02 — Self Evaluation Test (08-04-2021)",
   "s": "rank-booster",
   "sname": "Rank Booster",
   "sshort": "RB",
@@ -10166,7 +10166,7 @@
   "h": "b"
  },
  {
-  "t": "AIOT Leader paper \u2014 AIIMS pattern (36 pp, 200 Qs)",
+  "t": "AIOT Leader paper — AIIMS pattern (36 pp, 200 Qs)",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -10183,7 +10183,7 @@
   "h": "b"
  },
  {
-  "t": "Leader AIOT NEET-UG 2025 \u2014 paper",
+  "t": "Leader AIOT NEET-UG 2025 — paper",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -10200,7 +10200,7 @@
   "h": "b"
  },
  {
-  "t": "Nurture AIOT \u2014 full paper",
+  "t": "Nurture AIOT — full paper",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -10217,7 +10217,7 @@
   "h": "b"
  },
  {
-  "t": "11 BIO Mind Maps \u2014 all Class-11 chapters",
+  "t": "11 BIO Mind Maps — all Class-11 chapters",
   "s": "resources",
   "sname": "Resources",
   "sshort": "RES",
@@ -10251,7 +10251,7 @@
   "h": "b"
  },
  {
-  "t": "Named reactions \u2014 final formatted (12th Organic)",
+  "t": "Named reactions — final formatted (12th Organic)",
   "s": "resources",
   "sname": "Resources",
   "sshort": "RES",
@@ -10336,7 +10336,7 @@
   "h": "b"
  },
  {
-  "t": "OYM Term Test 03 NEET 2028 Code A \u00b7 29-08-2026",
+  "t": "OYM Term Test 03 NEET 2028 Code A · 29-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10359,7 +10359,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2028 TYM Test 01 Code D \u00b7 30-08-2026",
+  "t": "AIATS 2028 TYM Test 01 Code D · 30-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10382,7 +10382,7 @@
   "h": "a"
  },
  {
-  "t": "FT 04C RM Phase-3 XIIPassed \u00b7 04-11-2026",
+  "t": "FT 04C RM Phase-3 XIIPassed · 04-11-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10410,7 +10410,7 @@
   "h": "a"
  },
  {
-  "t": "FT 06B RM Phase-2 XIIPassed \u00b7 04-11-2026",
+  "t": "FT 06B RM Phase-2 XIIPassed · 04-11-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10433,7 +10433,7 @@
   "h": "a"
  },
  {
-  "t": "FT 02C RM Phase-3 \u00b7 26-08-2026",
+  "t": "FT 02C RM Phase-3 · 26-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10456,7 +10456,7 @@
   "h": "a"
  },
  {
-  "t": "FT 03A RM Phase-1 \u00b7 22-07-2026",
+  "t": "FT 03A RM Phase-1 · 22-07-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10479,7 +10479,7 @@
   "h": "a"
  },
  {
-  "t": "FT 04B RM Phase-2 XIIPassed \u00b7 09-09-2026",
+  "t": "FT 04B RM Phase-2 XIIPassed · 09-09-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10502,7 +10502,7 @@
   "h": "a"
  },
  {
-  "t": "FT 05A RM Phase-1 XIIPassed \u00b7 02-09-2026",
+  "t": "FT 05A RM Phase-1 XIIPassed · 02-09-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10525,7 +10525,7 @@
   "h": "a"
  },
  {
-  "t": "Pre NEET 2026 Code A Hindi \u00b7 01-05-2026",
+  "t": "Pre NEET 2026 Code A Hindi · 01-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10548,7 +10548,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 01P \u00b7 26-05-2026",
+  "t": "Project Phoenix CST 01P · 26-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10571,7 +10571,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 02P \u00b7 29-05-2026",
+  "t": "Project Phoenix CST 02P · 29-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10594,7 +10594,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 03P \u00b7 30-05-2026",
+  "t": "Project Phoenix CST 03P · 30-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10617,7 +10617,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 04P \u00b7 02-06-2026",
+  "t": "Project Phoenix CST 04P · 02-06-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10640,7 +10640,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 05P \u00b7 04-06-2026",
+  "t": "Project Phoenix CST 05P · 04-06-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10663,7 +10663,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 06P \u00b7 06-06-2026",
+  "t": "Project Phoenix CST 06P · 06-06-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10686,7 +10686,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 07P \u00b7 09-06-2026",
+  "t": "Project Phoenix CST 07P · 09-06-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10709,7 +10709,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix CST 09P \u00b7 13-06-2026",
+  "t": "Project Phoenix CST 09P · 13-06-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10749,7 +10749,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix PST 02P \u00b7 19-05-2026",
+  "t": "Project Phoenix PST 02P · 19-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10772,7 +10772,7 @@
   "h": "a"
  },
  {
-  "t": "Project Phoenix PST 04P \u00b7 23-05-2026",
+  "t": "Project Phoenix PST 04P · 23-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10795,7 +10795,7 @@
   "h": "a"
  },
  {
-  "t": "Online Major Test Paper \u00b7 22-05-2026",
+  "t": "Online Major Test Paper · 22-05-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -10818,7 +10818,7 @@
   "h": "b"
  },
  {
-  "t": "ReNEET Major Syllabus 1 2 Paper 1001CMD303052250117 \u00b7 18-05-2026",
+  "t": "ReNEET Major Syllabus 1 2 Paper 1001CMD303052250117 · 18-05-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -10841,7 +10841,7 @@
   "h": "b"
  },
  {
-  "t": "Online Test 01 ReNEET Paper \u00b7 23-05-2026",
+  "t": "Online Test 01 ReNEET Paper · 23-05-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -10864,7 +10864,7 @@
   "h": "b"
  },
  {
-  "t": "AIOT 02 Full Syllabus ReNEET 0000OMD303029250003 \u00b7 16-05-2026",
+  "t": "AIOT 02 Full Syllabus ReNEET 0000OMD303029250003 · 16-05-2026",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -10887,7 +10887,7 @@
   "h": "b"
  },
  {
-  "t": "AIOT 03 0000OMD303029250004 \u00b7 17-05-2026",
+  "t": "AIOT 03 0000OMD303029250004 · 17-05-2026",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -10910,7 +10910,7 @@
   "h": "b"
  },
  {
-  "t": "AIOT 04 0000OMD303029250005 \u00b7 18-05-2026",
+  "t": "AIOT 04 0000OMD303029250005 · 18-05-2026",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -10933,7 +10933,7 @@
   "h": "b"
  },
  {
-  "t": "Major 01 Plan A 1016CMD303031240047 QP + Solutionss \u00b7 24-02-2025",
+  "t": "Major 01 Plan A 1016CMD303031240047 QP + Solutionss · 24-02-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -10967,7 +10967,7 @@
   "h": "b"
  },
  {
-  "t": "FT 03B RM Phase-2 \u00b7 19-08-2026",
+  "t": "FT 03B RM Phase-2 · 19-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -10990,7 +10990,7 @@
   "h": "a"
  },
  {
-  "t": "FT 03B RM Phase-2 Hindi English \u00b7 19-08-2026",
+  "t": "FT 03B RM Phase-2 Hindi English · 19-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11024,7 +11024,7 @@
   "h": "b"
  },
  {
-  "t": "Term Exam TE 03F NEET 2027 XII Phase-1 \u00b7 06-09-2026",
+  "t": "Term Exam TE 03F NEET 2027 XII Phase-1 · 06-09-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11047,7 +11047,7 @@
   "h": "a"
  },
  {
-  "t": "Achiever Minor Test 01 1015CMD303054260001 \u00b7 28-06-2026",
+  "t": "Achiever Minor Test 01 1015CMD303054260001 · 28-06-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11064,7 +11064,7 @@
   "h": "b"
  },
  {
-  "t": "Achiever Minor Test 01 Hindi 1015CMD303054260001 \u00b7 28-06-2026",
+  "t": "Achiever Minor Test 01 Hindi 1015CMD303054260001 · 28-06-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11081,7 +11081,7 @@
   "h": "b"
  },
  {
-  "t": "AIATS 2027 RM Test 01 Code E \u00b7 01-11-2026",
+  "t": "AIATS 2027 RM Test 01 Code E · 01-11-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11109,7 +11109,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2027 RM Test 01 Code F \u00b7 01-11-2026",
+  "t": "AIATS 2027 RM Test 01 Code F · 01-11-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11137,7 +11137,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2026 RM Test 01 Code E \u00b7 02-11-2025",
+  "t": "AIATS 2026 RM Test 01 Code E · 02-11-2025",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11160,7 +11160,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2026 RM Test 01 Code F \u00b7 02-11-2025",
+  "t": "AIATS 2026 RM Test 01 Code F · 02-11-2025",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11183,7 +11183,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2028 TYM Test 01 Code C \u00b7 30-08-2026",
+  "t": "AIATS 2028 TYM Test 01 Code C · 30-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11206,7 +11206,7 @@
   "h": "a"
  },
  {
-  "t": "Enthuse Major 01 1001CMD303029240044 \u00b7 23-11-2024",
+  "t": "Enthuse Major 01 1001CMD303029240044 · 23-11-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11229,7 +11229,7 @@
   "h": "b"
  },
  {
-  "t": "Enthuse Major 02 1001CMD303029240045 \u00b7 28-11-2024",
+  "t": "Enthuse Major 02 1001CMD303029240045 · 28-11-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11252,7 +11252,7 @@
   "h": "b"
  },
  {
-  "t": "Enthuse Major 03 1001CMD303029240046 \u00b7 03-12-2024",
+  "t": "Enthuse Major 03 1001CMD303029240046 · 03-12-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11275,7 +11275,7 @@
   "h": "b"
  },
  {
-  "t": "DLP Major 03 0999DMD363103240017 \u00b7 16-02-2025",
+  "t": "DLP Major 03 0999DMD363103240017 · 16-02-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11298,7 +11298,7 @@
   "h": "b"
  },
  {
-  "t": "Project Phoenix PST 01P \u00b7 16-05-2026",
+  "t": "Project Phoenix PST 01P · 16-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11315,7 +11315,7 @@
   "h": "a"
  },
  {
-  "t": "Term Test TE 01J NEET 2028 XI Phase-4 \u00b7 07-10-2026",
+  "t": "Term Test TE 01J NEET 2028 XI Phase-4 · 07-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11332,7 +11332,7 @@
   "h": "a"
  },
  {
-  "t": "Term Test TE 02G NEET 2028 XI Phase-3 \u00b7 07-10-2026",
+  "t": "Term Test TE 02G NEET 2028 XI Phase-3 · 07-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11349,7 +11349,7 @@
   "h": "a"
  },
  {
-  "t": "Term Exam TE 03D TYM Phase-2 \u00b7 07-10-2026",
+  "t": "Term Exam TE 03D TYM Phase-2 · 07-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11366,7 +11366,7 @@
   "h": "a"
  },
  {
-  "t": "Term Exam TE 02D NEET 2028 XI Phase-2 \u00b7 12-08-2026",
+  "t": "Term Exam TE 02D NEET 2028 XI Phase-2 · 12-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11383,7 +11383,7 @@
   "h": "a"
  },
  {
-  "t": "Term Exam TE 02F NEET 2028 XI Phase-2 \u00b7 16-08-2026",
+  "t": "Term Exam TE 02F NEET 2028 XI Phase-2 · 16-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11400,7 +11400,7 @@
   "h": "a"
  },
  {
-  "t": "Term Exam TE 03E NEET 2028 XI Phase-2 \u00b7 10-10-2026",
+  "t": "Term Exam TE 03E NEET 2028 XI Phase-2 · 10-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11417,7 +11417,7 @@
   "h": "a"
  },
  {
-  "t": "FT 07A RM Phase-1 \u00b7 14-10-2026",
+  "t": "FT 07A RM Phase-1 · 14-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11434,7 +11434,7 @@
   "h": "a"
  },
  {
-  "t": "Pre ReNEET Test Code A QP + Solutions \u00b7 19-06-2026",
+  "t": "Pre ReNEET Test Code A QP + Solutions · 19-06-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11502,7 +11502,7 @@
   "h": "a"
  },
  {
-  "t": "ReNEET Major Test Schedule Updated \u00b7 15-05-2026",
+  "t": "ReNEET Major Test Schedule Updated · 15-05-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -11519,7 +11519,7 @@
   "h": "a"
  },
  {
-  "t": "Online Test 02 ReNEET Paper \u00b7 25-05-2026",
+  "t": "Online Test 02 ReNEET Paper · 25-05-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11536,7 +11536,7 @@
   "h": "b"
  },
  {
-  "t": "Online Test 14 Paper \u00b7 08-06-2026",
+  "t": "Online Test 14 Paper · 08-06-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11553,7 +11553,7 @@
   "h": "b"
  },
  {
-  "t": "Enthuse Test 02 5001CMD303021250010 \u00b7 08-06-2025",
+  "t": "Enthuse Test 02 5001CMD303021250010 · 08-06-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11570,11 +11570,11 @@
   "h": "b"
  },
  {
-  "t": "Leader Phase 789 Minor Test 4504CMD303037250001 \u00b7 30-07-2025",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader Phase 789 Minor Test 4504CMD303037250001 · 30-07-2025",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -11587,11 +11587,11 @@
   "h": "b"
  },
  {
-  "t": "Leader Unit Test 05 0999DMD363103250008 \u00b7 12-10-2025",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "Leader Unit Test 05 0999DMD363103250008 · 12-10-2025",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -11604,7 +11604,7 @@
   "h": "b"
  },
  {
-  "t": "DLP Test 0999DMD363103250002 Hindi QP + Solutions \u00b7 06-07-2025",
+  "t": "DLP Test 0999DMD363103250002 Hindi QP + Solutions · 06-07-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11621,7 +11621,7 @@
   "h": "b"
  },
  {
-  "t": "DLP Minor 05 Hindi 0999DMD363103250006 \u00b7 31-08-2025",
+  "t": "DLP Minor 05 Hindi 0999DMD363103250006 · 31-08-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11638,11 +11638,11 @@
   "h": "b"
  },
  {
-  "t": "DLP Leader Unit Test 07 0999DMD363103250009 \u00b7 02-11-2025",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "t": "DLP Leader Unit Test 07 0999DMD363103250009 · 02-11-2025",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "paper",
   "klabel": "PAPER",
   "tier": "S",
@@ -11655,7 +11655,7 @@
   "h": "b"
  },
  {
-  "t": "Major 03 Plan B 1016CMD303032240048 \u00b7 21-03-2025",
+  "t": "Major 03 Plan B 1016CMD303032240048 · 21-03-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11706,7 +11706,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test 01 1001CMD303058240008 \u00b7 29-09-2024",
+  "t": "SRG Test 01 1001CMD303058240008 · 29-09-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11723,7 +11723,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test 02 1001CMD303058240013 \u00b7 13-10-2024",
+  "t": "SRG Test 02 1001CMD303058240013 · 13-10-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11740,7 +11740,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test 03 1001CMD303058240014 \u00b7 20-10-2024",
+  "t": "SRG Test 03 1001CMD303058240014 · 20-10-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11757,7 +11757,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test 04 1001CMD303052240083 \u00b7 08-12-2024",
+  "t": "SRG Test 04 1001CMD303052240083 · 08-12-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11774,7 +11774,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test 05 1001OMD303052240075 \u00b7 08-12-2024",
+  "t": "SRG Test 05 1001OMD303052240075 · 08-12-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11791,7 +11791,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test 06 1001CMD303058240018 \u00b7 01-12-2024",
+  "t": "SRG Test 06 1001CMD303058240018 · 01-12-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11808,7 +11808,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Test 07 1001CMD303058240016 \u00b7 17-11-2024",
+  "t": "SRG Test 07 1001CMD303058240016 · 17-11-2024",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11825,7 +11825,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 27-09-2026 \u00b7 1016CMD303281260003",
+  "t": "SRG Paper · 27-09-2026 · 1016CMD303281260003",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11842,7 +11842,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 16-05-2026 \u00b7 1001CMD303001260004",
+  "t": "SRG Paper · 16-05-2026 · 1001CMD303001260004",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11859,7 +11859,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 19-07-2026 \u00b7 1001CMD303057260001",
+  "t": "SRG Paper · 19-07-2026 · 1001CMD303057260001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11876,7 +11876,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 18-10-2026 \u00b7 1001CMD303057261002",
+  "t": "SRG Paper · 18-10-2026 · 1001CMD303057261002",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11893,7 +11893,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Leader WT1 \u00b7 06-07-2025",
+  "t": "SRG Leader WT1 · 06-07-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11910,7 +11910,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Leader WT2 \u00b7 13-07-2025",
+  "t": "SRG Leader WT2 · 13-07-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11927,7 +11927,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 01-02-2025 \u00b7 1001CMD303029240069",
+  "t": "SRG Paper · 01-02-2025 · 1001CMD303029240069",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11944,7 +11944,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Leader WT3 \u00b7 20-07-2025",
+  "t": "SRG Leader WT3 · 20-07-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11961,7 +11961,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Leader WT4 \u00b7 03-08-2025",
+  "t": "SRG Leader WT4 · 03-08-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11978,7 +11978,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Leader WT5 \u00b7 10-08-2025",
+  "t": "SRG Leader WT5 · 10-08-2025",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -11995,7 +11995,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 21-06-2026 \u00b7 1001CMD303001260026",
+  "t": "SRG Paper · 21-06-2026 · 1001CMD303001260026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12012,7 +12012,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 02-11-2025 \u00b7 1016CMD303286250004",
+  "t": "SRG Paper · 02-11-2025 · 1016CMD303286250004",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12029,7 +12029,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 26-07-2026 \u00b7 1001CMD303001260037",
+  "t": "SRG Paper · 26-07-2026 · 1001CMD303001260037",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12046,7 +12046,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 09-08-2026 \u00b7 0000CMD303001260001",
+  "t": "SRG Paper · 09-08-2026 · 0000CMD303001260001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12063,7 +12063,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 23-08-2026 \u00b7 1001CMD303001260058",
+  "t": "SRG Paper · 23-08-2026 · 1001CMD303001260058",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12080,7 +12080,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 14-06-2026 \u00b7 1015CMD303005260002",
+  "t": "SRG Paper · 14-06-2026 · 1015CMD303005260002",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12097,7 +12097,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 09-08-2026 \u00b7 1001CMD303057260002",
+  "t": "SRG Paper · 09-08-2026 · 1001CMD303057260002",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12114,7 +12114,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 26-04-2026 \u00b7 1001CMD303001260001",
+  "t": "SRG Paper · 26-04-2026 · 1001CMD303001260001",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12131,7 +12131,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Paper \u00b7 02-08-2026 \u00b7 1016CMD303085260002",
+  "t": "SRG Paper · 02-08-2026 · 1016CMD303085260002",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12148,7 +12148,7 @@
   "h": "b"
  },
  {
-  "t": "DLP Paper (Hindi) \u00b7 17-08-2025 \u00b7 0999DMD363103250005",
+  "t": "DLP Paper (Hindi) · 17-08-2025 · 0999DMD363103250005",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12183,10 +12183,10 @@
  },
  {
   "t": "Leader Achiever OLTS Schedule Target 2027",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "bank",
   "klabel": "BANK / RESOURCE",
   "tier": "A",
@@ -12217,10 +12217,10 @@
  },
  {
   "t": "Leader Test Series Schedule Syllabus",
-  "s": "srg",
-  "sname": "SRG",
-  "sshort": "SRG",
-  "scolor": "#F04FCB",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
   "k": "bank",
   "klabel": "BANK / RESOURCE",
   "tier": "A",
@@ -12233,7 +12233,7 @@
   "h": "b"
  },
  {
-  "t": "AIOT 05 0000OMD303029250006 \u00b7 19-05-2026",
+  "t": "AIOT 05 0000OMD303029250006 · 19-05-2026",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -12250,7 +12250,7 @@
   "h": "b"
  },
  {
-  "t": "AIOT 06 0000OMD303029250007 \u00b7 20-05-2026",
+  "t": "AIOT 06 0000OMD303029250007 · 20-05-2026",
   "s": "aiot",
   "sname": "AIOT",
   "sshort": "AIOT",
@@ -12318,7 +12318,7 @@
   "h": "b"
  },
  {
-  "t": "AIATS 2026 RM Test 02 Code F \u00b7 30-11-2025",
+  "t": "AIATS 2026 RM Test 02 Code F · 30-11-2025",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12341,7 +12341,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2026 RM Test 03 Code E \u00b7 28-12-2025",
+  "t": "AIATS 2026 RM Test 03 Code E · 28-12-2025",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12364,7 +12364,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2026 RM Test 04 Code E \u00b7 18-01-2026",
+  "t": "AIATS 2026 RM Test 04 Code E · 18-01-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12387,7 +12387,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2023 RM Test 01 Code E \u00b7 04-12-2022",
+  "t": "AIATS 2023 RM Test 01 Code E · 04-12-2022",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12404,7 +12404,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2026 Test 05 Code B QP + Solutions \u00b7 28-12-2025",
+  "t": "AIATS 2026 Test 05 Code B QP + Solutions · 28-12-2025",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12421,7 +12421,7 @@
   "h": "a"
  },
  {
-  "t": "FT 03B RM P2 \u00b7 20-08-2025",
+  "t": "FT 03B RM P2 · 20-08-2025",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12438,7 +12438,7 @@
   "h": "a"
  },
  {
-  "t": "FTS 2024 Test 05 Code D Phase 2 \u00b7 16-04-2024",
+  "t": "FTS 2024 Test 05 Code D Phase 2 · 16-04-2024",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12455,7 +12455,7 @@
   "h": "a"
  },
  {
-  "t": "NBTS 01E RM P5 \u00b7 17-12-2025",
+  "t": "NBTS 01E RM P5 · 17-12-2025",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12472,7 +12472,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2028 TYM Test 01 Code I \u00b7 01-11-2026",
+  "t": "AIATS 2028 TYM Test 01 Code I · 01-11-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12495,7 +12495,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2028 TYM Test 02 Code D \u00b7 25-10-2026",
+  "t": "AIATS 2028 TYM Test 02 Code D · 25-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12518,7 +12518,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS Prime Part Test 01 Code E \u00b7 30-08-2026",
+  "t": "AIATS Prime Part Test 01 Code E · 30-08-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12535,7 +12535,7 @@
   "h": "a"
  },
  {
-  "t": "PRE-AIATS 02 Class 11 Code A \u00b7 24-10-2026",
+  "t": "PRE-AIATS 02 Class 11 Code A · 24-10-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12552,7 +12552,7 @@
   "h": "a"
  },
  {
-  "t": "AIATS 2027 RM Test 01 Code E&F Masked Questions \u00b7 01-11-2026",
+  "t": "AIATS 2027 RM Test 01 Code E&F Masked Questions · 01-11-2026",
   "s": "aiats",
   "sname": "AIATS",
   "sshort": "AIATS",
@@ -12586,7 +12586,7 @@
   "h": "b"
  },
  {
-  "t": "SRG Bio-Molecules Test \u00b7 1103CMD303021230028",
+  "t": "SRG Bio-Molecules Test · 1103CMD303021230028",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12654,7 +12654,7 @@
   "h": "b"
  },
  {
-  "t": "FST-12 \u00b7 22-10-2026",
+  "t": "FST-12 · 22-10-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12671,7 +12671,7 @@
   "h": "b"
  },
  {
-  "t": "FST-13 \u00b7 29-10-2026",
+  "t": "FST-13 · 29-10-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
@@ -12688,7 +12688,7 @@
   "h": "b"
  },
  {
-  "t": "FST-14 \u00b7 05-11-2026",
+  "t": "FST-14 · 05-11-2026",
   "s": "srg",
   "sname": "SRG",
   "sshort": "SRG",
