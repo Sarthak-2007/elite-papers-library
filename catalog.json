@@ -4353,6 +4353,11 @@
     "f": "aiatsprime-unit-test-05-hindi-ans-sol-20-09-2026-75524a80.pdf",
     "label": "Solution (Hindi)",
     "h": "a"
+   },
+   {
+    "f": "aiats-prime-ut-05-20-09-2026-solution-english-61c7fa81.pdf",
+    "label": "Solution (English)",
+    "h": "a"
    }
   ],
   "tierColor": "#F04FCB",
@@ -10433,6 +10438,11 @@
     "f": "ft-06b-rm-p2-xiipassed-answer-key-c3f70391.pdf",
     "label": "Answer Key",
     "h": "a"
+   },
+   {
+    "f": "ft-06b-rm-p2-04-11-2026-solution-hindi-2c4c7571.pdf",
+    "label": "Solution (Hindi)",
+    "h": "a"
    }
   ],
   "tierColor": "#F04FCB",
@@ -12557,7 +12567,13 @@
   "b": 1850440,
   "date": "30-08-2026",
   "f": "aiats-prime-part-test-01-code-e-30-08-2026-aa25f749.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "aiats-prime-pt-01-code-e-30-08-2026-solution-3d642db0.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "a"
  },
@@ -16427,7 +16443,13 @@
   "b": 9970794,
   "date": "01-05-2026",
   "f": "pre-neet-2026-code-b-01-05-2026-898131b5.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "pre-neet-2026-code-b-01-05-2026-solution-6e447050.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "b"
  },
@@ -16478,7 +16500,13 @@
   "b": 2562775,
   "date": "",
   "f": "aiot-leader-mock-test-neet-ug-2025-sample-paper-ffd19456.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "aiot-leader-mock-test-neet-ug-2025-sample-solution-b83fa056.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "b"
  },
@@ -17516,6 +17544,1287 @@
   "b": 1631928,
   "date": "",
   "f": "super-chaina-phase-1-revision-schedule-2023-24-25db9284.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Part Test 02 \u00b7 07-10-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 18,
+  "b": 5134444,
+  "date": "07-10-2026",
+  "f": "aiats-prime-pt-02-07-10-2026-e75808d3.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-pt-02-07-10-2026-solution-f6416610.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Unit Test 03 \u00b7 23-08-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 17,
+  "b": 4911620,
+  "date": "23-08-2026",
+  "f": "aiats-prime-ut-03-23-08-2026-55a05d80.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-ut-03-23-08-2026-solution-8c47d81f.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Unit Test 04 \u00b7 09-09-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 17,
+  "b": 4579430,
+  "date": "09-09-2026",
+  "f": "aiats-prime-ut-04-09-09-2026-a5845cac.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-ut-04-09-09-2026-solution-914a7ed8.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Unit Test 06 \u00b7 30-09-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 18,
+  "b": 4997153,
+  "date": "30-09-2026",
+  "f": "aiats-prime-ut-06-30-09-2026-010573c6.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-ut-06-30-09-2026-solution-3660b3b5.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Unit Test 07 \u00b7 21-10-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 20,
+  "b": 5310322,
+  "date": "21-10-2026",
+  "f": "aiats-prime-ut-07-21-10-2026-a55d36f7.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-ut-07-21-10-2026-solution-e3dd5080.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Unit Test 08 \u00b7 15-11-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 19,
+  "b": 5226529,
+  "date": "15-11-2026",
+  "f": "aiats-prime-ut-08-15-11-2026-63a88cf5.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-ut-08-15-11-2026-solution-a84f9955.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Cumulative Test 01 Code A \u00b7 05-10-2025",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 18,
+  "b": 2456899,
+  "date": "05-10-2025",
+  "f": "aiats-prime-ct-01-code-a-05-10-2025-c69c959a.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-ct-01-code-a-05-10-2025-solution-6a1684e6.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Prime Unit Test 10 Code E \u00b7 07-10-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 16,
+  "b": 1521620,
+  "date": "07-10-2026",
+  "f": "aiats-prime-ut-10-code-e-07-10-2026-408da02b.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-ut-10-code-e-07-10-2026-solution-d27a599e.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "One Year NEET 2026 Part Test 03 (XII Passed)",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 58,
+  "b": 4439694,
+  "date": "",
+  "f": "oneyear-neet2026-pt-03-2e19ed2d.pdf",
+  "sols": [
+   {
+    "f": "oneyear-neet2026-pt-03-solution-d72d0875.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "One Year NEET 2026 Part Test 04 (XII Passed)",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 27,
+  "b": 1350940,
+  "date": "",
+  "f": "oneyear-neet2026-pt-04-e44a8a2c.pdf",
+  "sols": [
+   {
+    "f": "oneyear-neet2026-pt-04-solution-92f37f8e.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "One Year NEET 2026 Unit Test 08 (XII Passed)",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 879739,
+  "date": "",
+  "f": "oneyear-neet2026-ut-08-25dd9b88.pdf",
+  "sols": [
+   {
+    "f": "oneyear-neet2026-ut-08-solution-e0f603ea.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "One Year NEET 2026 Unit Test 09 (XII Passed)",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 26,
+  "b": 828743,
+  "date": "",
+  "f": "oneyear-neet2026-ut-09-fa6ade6f.pdf",
+  "sols": [
+   {
+    "f": "oneyear-neet2026-ut-09-solution-752d66e9.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "One Year NEET 2026 Unit Test 11 (XII Passed)",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 842408,
+  "date": "",
+  "f": "oneyear-neet2026-ut-11-30756bff.pdf",
+  "sols": [
+   {
+    "f": "oneyear-neet2026-ut-11-solution-31e7004b.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "FT-07B RM Phase 2 \u00b7 09-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 15,
+  "b": 1965406,
+  "date": "09-12-2026",
+  "f": "ft-07b-rm-p2-09-12-2026-e0aa8f99.pdf",
+  "sols": [
+   {
+    "f": "ft-07b-rm-p2-09-12-2026-solution-d85a8c7a.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "FT-03E RM Phase 5 \u00b7 09-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 13,
+  "b": 1849122,
+  "date": "09-12-2026",
+  "f": "ft-03e-rm-p5-09-12-2026-710a3cb6.pdf",
+  "sols": [
+   {
+    "f": "ft-03e-rm-p5-09-12-2026-solution-c58ad76f.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "FT-05C RM Phase 3 \u00b7 09-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 13,
+  "b": 3892571,
+  "date": "09-12-2026",
+  "f": "ft-05c-rm-p3-09-12-2026-156cd150.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-01A Code A \u00b7 09-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 518883,
+  "date": "09-04-2026",
+  "f": "aim720-cst-01a-code-a-09-04-2026-039e5f69.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-01a-code-a-09-04-2026-solution-abb6bdb1.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-02A Code A \u00b7 10-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 23,
+  "b": 2478154,
+  "date": "10-04-2026",
+  "f": "aim720-cst-02a-code-a-10-04-2026-419477ea.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-02a-code-a-10-04-2026-solution-c9a3d10a.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-03A Code A \u00b7 13-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 23,
+  "b": 528007,
+  "date": "13-04-2026",
+  "f": "aim720-cst-03a-code-a-13-04-2026-87c4ed5f.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-03a-code-a-13-04-2026-solution-8a784fd8.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-04A Code A \u00b7 14-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 2548764,
+  "date": "14-04-2026",
+  "f": "aim720-cst-04a-code-a-14-04-2026-eef27473.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-04a-code-a-14-04-2026-solution-abe0ef7b.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-06A Code A \u00b7 17-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 25,
+  "b": 8037881,
+  "date": "17-04-2026",
+  "f": "aim720-cst-06a-code-a-17-04-2026-de492088.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-06a-code-a-17-04-2026-solution-ae8312b3.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-07A Code A \u00b7 20-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 25,
+  "b": 7922242,
+  "date": "20-04-2026",
+  "f": "aim720-cst-07a-code-a-20-04-2026-1fb6b46a.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-07a-code-a-20-04-2026-solution-7275456c.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-08A Code A \u00b7 21-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 2407765,
+  "date": "21-04-2026",
+  "f": "aim720-cst-08a-code-a-21-04-2026-7795d367.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-08a-code-a-21-04-2026-solution-006fd9a5.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-09A Code A \u00b7 23-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 23,
+  "b": 7410545,
+  "date": "23-04-2026",
+  "f": "aim720-cst-09a-code-a-23-04-2026-be3e2a47.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-09a-code-a-23-04-2026-solution-e7496384.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-10A Code A \u00b7 24-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 7003229,
+  "date": "24-04-2026",
+  "f": "aim720-cst-10a-code-a-24-04-2026-f89e5f22.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-10a-code-a-24-04-2026-solution-fee78838.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-11A Code A \u00b7 27-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 2266360,
+  "date": "27-04-2026",
+  "f": "aim720-cst-11a-code-a-27-04-2026-dd970581.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-11a-code-a-27-04-2026-solution-3955fdd1.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 CST-13A Code A \u00b7 30-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 20,
+  "b": 2312252,
+  "date": "30-04-2026",
+  "f": "aim720-cst-13a-code-a-30-04-2026-a523b77e.pdf",
+  "sols": [
+   {
+    "f": "aim720-cst-13a-code-a-30-04-2026-solution-f74927e2.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 PST-04A Code A \u00b7 06-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 27,
+  "b": 2444859,
+  "date": "06-04-2026",
+  "f": "aim720-pst-04a-code-a-06-04-2026-4a925b3a.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 PST-05A Code A \u00b7 07-04-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 7457091,
+  "date": "07-04-2026",
+  "f": "aim720-pst-05a-code-a-07-04-2026-217a7785.pdf",
+  "sols": [
+   {
+    "f": "aim720-pst-05-code-a-key-db5752ed.pdf",
+    "label": "Answer Key",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIM720 PST-1A Code A \u00b7 27-03-2025 (Paper + Solutions)",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 43,
+  "b": 14101946,
+  "date": "27-03-2025",
+  "f": "aim720-pst-1a-code-a-27-03-2025-paper-with-solutions-8d487300.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "Victory PST-01F \u00b7 20-05-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 20,
+  "b": 340507,
+  "date": "20-05-2026",
+  "f": "victory-pst-01f-20-05-2026-12761dd1.pdf",
+  "sols": [
+   {
+    "f": "victory-pst-01f-20-05-2026-solution-1c5da2f5.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "Achiever DLP Minor Test 05 \u00b7 06-12-2026 \u00b7 0999DMD363166260006",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 83,
+  "b": 845309,
+  "date": "",
+  "f": "achiever-dlp-minor-test-05-06-12-2026-0999dmd363166260006-9ff755f5.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "Leader DLP Minor Test 09 \u00b7 06-12-2026 \u00b7 0999DMD363104260012",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 84,
+  "b": 1015845,
+  "date": "",
+  "f": "leader-dlp-minor-test-09-06-12-2026-0999dmd363104260012-3df20cf2.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "Minor Test 01 \u00b7 02-08-2026 \u00b7 5001CMD303036260001",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 61,
+  "b": 570839,
+  "date": "",
+  "f": "minor-test-01-02-08-2026-5001cmd303036260001-0b00be05.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "Minor Test 03 \u00b7 29-11-2026 \u00b7 1001CMD307411261005",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 77,
+  "b": 957022,
+  "date": "",
+  "f": "minor-test-03-29-11-2026-1001cmd307411261005-c41f1a43.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "Minor Test 06 \u00b7 23-11-2026 \u00b7 2451CMD303031261003",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 73,
+  "b": 863685,
+  "date": "",
+  "f": "minor-test-06-23-11-2026-2451cmd303031261003-13142bd3.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG Alpha Achiever Test 04 MAAT \u00b7 06-12-2026 \u00b7 1016CMD303583261026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 81,
+  "b": 770625,
+  "date": "",
+  "f": "srg-alpha-achiever-test-04-maat-06-12-2026-1016cmd303583261026-6b59053c.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG Spark Pro Test 01 MAAT \u00b7 22-11-2026 \u00b7 1016CMD303583261020",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 82,
+  "b": 873916,
+  "date": "",
+  "f": "srg-spark-pro-test-01-maat-22-11-2026-1016cmd303583261020-051e98bb.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG Minor Test 05 \u00b7 22-11-2026 \u00b7 1016CMD303086261011",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 80,
+  "b": 651907,
+  "date": "",
+  "f": "srg-minor-test-05-22-11-2026-1016cmd303086261011-2ef74071.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG Paper \u00b7 18-10-2026 \u00b7 1016CMD303086261017",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 74,
+  "b": 714496,
+  "date": "",
+  "f": "srg-paper-18-10-2026-1016cmd303086261017-9f88c806.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG MAZB Test 06 \u00b7 18-10-2026 \u00b7 1001CMD303055261004",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 78,
+  "b": 906330,
+  "date": "",
+  "f": "srg-mazb-test-06-18-10-2026-1001cmd303055261004-e6be48fd.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG MAZC Test 04 \u00b7 27-09-2026 \u00b7 1001CMD303057260008",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 79,
+  "b": 858074,
+  "date": "",
+  "f": "srg-mazc-test-04-27-09-2026-1001cmd303057260008-e25648a1.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG MAZB Test 05 \u00b7 27-09-2026 \u00b7 1001CMD303055260012",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 75,
+  "b": 816409,
+  "date": "",
+  "f": "srg-mazb-test-05-27-09-2026-1001cmd303055260012-33923338.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG MAAY Test 03 \u00b7 03-10-2026 \u00b7 1016CMD303086260009",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 77,
+  "b": 766556,
+  "date": "",
+  "f": "srg-maay-test-03-03-10-2026-1016cmd303086260009-d6a20daa.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG MAZC Review Test 01 \u00b7 12-09-2026 \u00b7 1001CMD303057260007",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 74,
+  "b": 848415,
+  "date": "",
+  "f": "srg-mazc-review-test-01-12-09-2026-1001cmd303057260007-2f253f41.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG MAZB Test 04 \u00b7 06-09-2026 \u00b7 1001CMD303055260010",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 71,
+  "b": 707299,
+  "date": "",
+  "f": "srg-mazb-test-04-06-09-2026-1001cmd303055260010-54bace84.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG Alpha Achiever MAAZ \u00b7 11-10-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 57,
+  "b": 6684357,
+  "date": "11-10-2026",
+  "f": "srg-alpha-achiever-maaz-11-10-2026-d02aecde.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG Major ReNEET \u00b7 06-06-2026 \u00b7 1016CMD303031250070",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 56,
+  "b": 20051802,
+  "date": "",
+  "f": "srg-major-reneet-06-06-2026-1016cmd303031250070-5bd318d1.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "Leader Phase 4-6 Minor Test 01 \u00b7 29-07-2026",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 33,
+  "b": 6393446,
+  "date": "29-07-2026",
+  "f": "leader-phase-4to6-minor-test-01-29-07-2026-b451a2e3.pdf",
+  "sols": [
+   {
+    "f": "leader-phase-4to6-minor-test-01-29-07-2026-solution-b1f835ff.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SRG Nurture Test 02 Phase 1 & 2 \u00b7 26-07-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 6035555,
+  "date": "26-07-2026",
+  "f": "srg-nurture-test-02-phase-1-2-26-07-2026-f44f2e30.pdf",
+  "sols": [
+   {
+    "f": "srg-nurture-test-02-phase-1-2-26-07-2026-solution-8be7d690.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "RBTS-01 \u00b7 25-11-2026 (Test ID 801)",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 48,
+  "b": 6893151,
+  "date": "25-11-2026",
+  "f": "rbts-01-25-11-2026-3a6ef2d5.pdf",
+  "sols": [
+   {
+    "f": "rbts-01-25-11-2026-solution-5f6493fd.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "RBTS-02 \u00b7 29-11-2026",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 40,
+  "b": 6116000,
+  "date": "29-11-2026",
+  "f": "rbts-02-29-11-2026-50ba9007.pdf",
+  "sols": [
+   {
+    "f": "rbts-02-29-11-2026-solution-cc692f37.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SR Elite SET-1 GT-01 \u00b7 08-01-2025",
+  "s": "sr-elite",
+  "sname": "SR Elite",
+  "sshort": "SE",
+  "scolor": "#493EA4",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 10567479,
+  "date": "08-01-2025",
+  "f": "sr-elite-set-1-gt-01-08-01-2025-12f10f19.pdf",
+  "sols": [
+   {
+    "f": "sr-elite-set-1-gt-01-key-solutions-partial-08-01-2025-7b22eb63.pdf",
+    "label": "Key + Solutions (partial \u2014 Biology grids blank)",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SR Elite Special GT-02 \u00b7 24-03-2026",
+  "s": "sr-elite",
+  "sname": "SR Elite",
+  "sshort": "SE",
+  "scolor": "#493EA4",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 13006685,
+  "date": "24-03-2026",
+  "f": "sr-elite-special-gt-02-24-03-2026-ac212d28.pdf",
+  "sols": [
+   {
+    "f": "sr-elite-special-gt-02-solutions-24-03-2026-5e65d6a8.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "SR Elite SET-1 Module Test 10 \u00b7 04-11-2024",
+  "s": "sr-elite",
+  "sname": "SR Elite",
+  "sshort": "SE",
+  "scolor": "#493EA4",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 10745296,
+  "date": "04-11-2024",
+  "f": "sr-elite-set-1-module-test-10-04-11-2024-9cdde94a.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIOT Major Leader & Achiever \u00b7 20-04-2025 \u00b7 0000CMD303031240002",
+  "s": "aiot",
+  "sname": "AIOT",
+  "sshort": "AIOT",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 46,
+  "b": 18393678,
+  "date": "",
+  "f": "aiot-major-leader-achiever-20-04-2025-0000cmd303031240002-250fea0f.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "AIOT Nurture Mock Test NEET-UG 2025 Sample Paper",
+  "s": "aiot",
+  "sname": "AIOT",
+  "sshort": "AIOT",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 45,
+  "b": 4684844,
+  "date": "",
+  "f": "aiot-nurture-mock-test-neet-ug-2025-sample-paper-8b999b37.pdf",
+  "sols": [
+   {
+    "f": "aiot-nurture-mock-test-neet-ug-2025-sample-solution-c4b226ba.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "b"
+ },
+ {
+  "t": "NEET Major Offline Test Series Schedule 2026-27",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 3,
+  "b": 2684458,
+  "date": "",
+  "f": "neet-major-offline-test-series-schedule-2026-27-f329743c.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "b"
+ },
+ {
+  "t": "NEET Major Online Test Series Phase-1 Schedule 2026-27",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 3,
+  "b": 257435,
+  "date": "",
+  "f": "neet-major-online-test-series-phase-1-schedule-2026-27-c1d08c4e.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Schedule Class 12 Studying 2026-27",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 5,
+  "b": 732747,
+  "date": "",
+  "f": "aiats-schedule-class-12-2026-27-9143d076.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "b"
+ },
+ {
+  "t": "AIATS Schedule Class XII Passed 2026-27",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 4,
+  "b": 1255353,
+  "date": "",
+  "f": "aiats-schedule-class-xii-passed-2026-27-0f5eef8b.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "b"
+ },
+ {
+  "t": "Project Phoenix Phase-2 Planner ReNEET 2026 v2",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 3,
+  "b": 267999,
+  "date": "",
+  "f": "project-phoenix-p2-planner-reneet-2026-v2-53cc1129.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "b"
+ },
+ {
+  "t": "Victory Batch Planner ReNEET 2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 2,
+  "b": 670942,
+  "date": "",
+  "f": "victory-batch-planner-reneet-2026-37aa3396.pdf",
   "sols": [],
   "tierColor": "#493EA4",
   "h": "b"
