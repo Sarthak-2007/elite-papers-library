@@ -12709,7 +12709,13 @@
   "b": 6325069,
   "date": "22-10-2026",
   "f": "fst-12-test-212-22-10-2026-144840bb.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "fst-12-22-10-2026-solution-0ffab767.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "b"
  },
@@ -12726,7 +12732,13 @@
   "b": 4682473,
   "date": "29-10-2026",
   "f": "fst-13-test-213-29-10-2026-07c37f71.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "fst-13-29-10-2026-solution-464b59b2.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "b"
  },
@@ -12743,7 +12755,13 @@
   "b": 5602563,
   "date": "05-11-2026",
   "f": "fst-14-test-214-05-11-2026-988e3111.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "fst-14-05-11-2026-solution-12b9214d.pdf",
+    "label": "Solution",
+    "h": "b"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "b"
  },
@@ -17906,7 +17924,13 @@
   "b": 3892571,
   "date": "09-12-2026",
   "f": "ft-05c-rm-p3-09-12-2026-156cd150.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "ft-05c-rm-p3-09-12-2026-answer-key-2f4dc2a9.pdf",
+    "label": "Answer Key",
+    "h": "b"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "b"
  },
@@ -18528,7 +18552,13 @@
   "b": 20051802,
   "date": "",
   "f": "srg-major-reneet-06-06-2026-1016cmd303031250070-5bd318d1.pdf",
-  "sols": [],
+  "sols": [
+   {
+    "f": "srg-reneet-06-answer-key-solutions-68db9060.pdf",
+    "label": "Answer Key + Solutions",
+    "h": "b"
+   }
+  ],
   "tierColor": "#F04FCB",
   "h": "b"
  },
@@ -18828,5 +18858,2033 @@
   "sols": [],
   "tierColor": "#493EA4",
   "h": "b"
+ },
+ {
+  "t": "AIATS 2025 OYM Test 05 Code A \u00b7 05-01-2025",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 3349894,
+  "date": "05-01-2025",
+  "f": "aiats-2025-oym-test-05-code-a-05-01-2025-a00d6ea3.pdf",
+  "sols": [
+   {
+    "f": "aiats-2025-oym-test-05-code-a-05-01-2025-answer-key-3289e5c6.pdf",
+    "label": "Answer Key",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "AIATS 2027 OYM Test 04 Code A \u00b7 13-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 3266002,
+  "date": "13-12-2026",
+  "f": "aiats-2027-oym-test-04-code-a-13-12-2026-0499d45f.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "AIATS Prime Part Test 03 \u00b7 13-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 19,
+  "b": 4767590,
+  "date": "13-12-2026",
+  "f": "aiats-prime-part-test-03-13-12-2026-ead60a09.pdf",
+  "sols": [
+   {
+    "f": "aiats-prime-part-test-03-13-12-2026-solution-772d3c17.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "AIM720 PST-01 NEET 2027",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 6161781,
+  "date": "",
+  "f": "aim720-pst-01-neet-2027-7eaac172.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "AIM720 PST-01A Code A \u00b7 31-03-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 25,
+  "b": 9035043,
+  "date": "31-03-2026",
+  "f": "aim720-pst-01a-code-a-31-03-2026-af83957e.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Achiever Test Physics & Chemistry \u00b7 18-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 7,
+  "b": 2160869,
+  "date": "18-12-2026",
+  "f": "achiever-test-physics-chemistry-18-12-2026-d85c5eaa.pdf",
+  "sols": [
+   {
+    "f": "achiever-test-physics-chemistry-18-12-2026-solution-cd063e72.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "CSS-02 sheet (Physics, keyed to AIATS-02)",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "A",
+  "p": 5,
+  "b": 1382254,
+  "date": "",
+  "f": "css-02-sheet-physics-keyed-to-aiats-02-a0a5c5ea.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "FT-04D RM Phase 4 \u00b7 16-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 12,
+  "b": 364985,
+  "date": "16-12-2026",
+  "f": "ft-04d-rm-phase-4-16-12-2026-5d350bfb.pdf",
+  "sols": [
+   {
+    "f": "ft-04d-rm-phase-4-16-12-2026-solution-81427270.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "NBTS-01 Code A OYM Phase 1 \u00b7 09-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 14,
+  "b": 5442214,
+  "date": "09-12-2026",
+  "f": "nbts-01-code-a-oym-phase-1-09-12-2026-03b444fe.pdf",
+  "sols": [
+   {
+    "f": "nbts-01-code-a-oym-phase-1-09-12-2026-solution-d4ab2cea.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "PT-01 (AIATS-03) RM \u00b7 07-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 11,
+  "b": 4636996,
+  "date": "07-12-2026",
+  "f": "pt-01-aiats-03-rm-07-12-2026-2e977a50.pdf",
+  "sols": [
+   {
+    "f": "pt-01-aiats-03-rm-07-12-2026-solution-49577d76.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "RM AIATS-03 Preparatory Test 03 \u00b7 19-12-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 20,
+  "b": 5040099,
+  "date": "19-12-2026",
+  "f": "rm-aiats-03-preparatory-test-03-19-12-2026-50c00677.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "TYM NRT-01 Code A Phase 1 & 2 \u00b7 23-08-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 13,
+  "b": 1777814,
+  "date": "23-08-2026",
+  "f": "tym-nrt-01-code-a-phase-1-2-23-08-2026-59e2d489.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Victory PST-07F \u00b7 13-06-2026",
+  "s": "aiats",
+  "sname": "AIATS",
+  "sshort": "AIATS",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 18,
+  "b": 358594,
+  "date": "13-06-2026",
+  "f": "victory-pst-07f-13-06-2026-d5383a49.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "AIOT-01 Full Syllabus ReNEET \u00b7 15-05-2026 \u00b7 0000OMD303029250002",
+  "s": "aiot",
+  "sname": "AIOT",
+  "sshort": "AIOT",
+  "scolor": "#377ED0",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 64,
+  "b": 625181,
+  "date": "",
+  "f": "aiot-01-full-syllabus-reneet-15-05-2026-0000omd303029250002-5c06f6ea.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "RBTS-01 \u00b7 26-11-2025",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 10918349,
+  "date": "26-11-2025",
+  "f": "rbts-01-26-11-2025-f38174e2.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "RBTS-03 \u00b7 17-12-2025 (Test ID 903)",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 48,
+  "b": 21746729,
+  "date": "17-12-2025",
+  "f": "rbts-03-17-12-2025-test-id-903-2f615153.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "RBTS-04 \u00b7 13-12-2026 (Test ID 804)",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 3537667,
+  "date": "13-12-2026",
+  "f": "rbts-04-13-12-2026-test-id-804-b441d237.pdf",
+  "sols": [
+   {
+    "f": "rbts-04-13-12-2026-test-id-804-solution-8f6b8bc0.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "RBTS-05 \u00b7 07-01-2026 (Test ID 905)",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 56,
+  "b": 24174957,
+  "date": "07-01-2026",
+  "f": "rbts-05-07-01-2026-test-id-905-6d85a322.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "RBTS-06 \u00b7 14-01-2026 (Test ID 906)",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 44,
+  "b": 15759071,
+  "date": "14-01-2026",
+  "f": "rbts-06-14-01-2026-test-id-906-9b4e3b19.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "VMC RBTS Test 08 \u00b7 15-04-2026",
+  "s": "rank-booster",
+  "sname": "Rank Booster",
+  "sshort": "RB",
+  "scolor": "#E2BC39",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 11343133,
+  "date": "15-04-2026",
+  "f": "vmc-rbts-test-08-15-04-2026-33bc9c52.pdf",
+  "sols": [
+   {
+    "f": "vmc-rbts-test-08-15-04-2026-solution-efaf1759.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "BTS-04 \u00b7 26-09-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 22,
+  "b": 2852417,
+  "date": "26-09-2026",
+  "f": "bts-04-26-09-2026-7fe130fe.pdf",
+  "sols": [
+   {
+    "f": "bts-04-26-09-2026-solution-2402dd7f.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "BTS-08 \u00b7 14-11-2026 (Test ID 308)",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 3509860,
+  "date": "14-11-2026",
+  "f": "bts-08-14-11-2026-test-id-308-d43004bd.pdf",
+  "sols": [
+   {
+    "f": "bts-08-14-11-2026-test-id-308-solution-7fc5c970.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "FST-11 \u00b7 15-10-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 52,
+  "b": 6942478,
+  "date": "15-10-2026",
+  "f": "fst-11-15-10-2026-cfc66e0d.pdf",
+  "sols": [
+   {
+    "f": "fst-11-15-10-2026-solution-8a2c9054.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "FST-17 \u00b7 19-11-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 44,
+  "b": 6072488,
+  "date": "19-11-2026",
+  "f": "fst-17-19-11-2026-5aa09fe1.pdf",
+  "sols": [
+   {
+    "f": "fst-17-19-11-2026-solution-3d8edf44.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "NEET-06 \u00b7 27-09-2026 (Test ID 106)",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 52,
+  "b": 5575198,
+  "date": "27-09-2026",
+  "f": "neet-06-27-09-2026-test-id-106-fad6c8c4.pdf",
+  "sols": [
+   {
+    "f": "neet-06-27-09-2026-test-id-106-solution-a9475816.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "NEET-07 \u00b7 18-10-2026 (Test ID 107)",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 52,
+  "b": 3536464,
+  "date": "18-10-2026",
+  "f": "neet-07-18-10-2026-test-id-107-ff7fde02.pdf",
+  "sols": [
+   {
+    "f": "neet-07-18-10-2026-test-id-107-solution-78783484.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SBTS-01 \u00b7 07-09-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 50,
+  "b": 6149655,
+  "date": "07-09-2026",
+  "f": "sbts-01-07-09-2026-856da338.pdf",
+  "sols": [
+   {
+    "f": "sbts-01-07-09-2026-solution-6114d9c5.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SBTS-03 \u00b7 05-10-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 52,
+  "b": 6095421,
+  "date": "05-10-2026",
+  "f": "sbts-03-05-10-2026-d7d982fa.pdf",
+  "sols": [
+   {
+    "f": "sbts-03-05-10-2026-solution-c78bd015.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SBTS-04 \u00b7 19-10-2026 (Test ID 404)",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 44,
+  "b": 5733185,
+  "date": "19-10-2026",
+  "f": "sbts-04-19-10-2026-test-id-404-b565b01f.pdf",
+  "sols": [
+   {
+    "f": "sbts-04-19-10-2026-test-id-404-solution-aea8b6dd.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 28-06-2026 \u00b7 1015CMD303022260005",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 70,
+  "b": 591667,
+  "date": "",
+  "f": "srg-paper-28-06-2026-1015cmd303022260005-908350af.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 26-07-2026 \u00b7 1015CMD303022260009",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 72,
+  "b": 704709,
+  "date": "",
+  "f": "srg-paper-26-07-2026-1015cmd303022260009-7269b7a1.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 06-09-2026 \u00b7 1015CMD303022260017",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 78,
+  "b": 619473,
+  "date": "",
+  "f": "srg-paper-06-09-2026-1015cmd303022260017-9f057bdb.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 25-10-2026 \u00b7 1016CMD303086261006",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 78,
+  "b": 969689,
+  "date": "",
+  "f": "srg-paper-25-10-2026-1016cmd303086261006-f01b969b.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 17-05-2026 \u00b7 1015CMD303022260001",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 71,
+  "b": 723521,
+  "date": "",
+  "f": "srg-paper-17-05-2026-1015cmd303022260001-c11ec7fc.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 11-10-2026 \u00b7 1016CMD303086261003",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 77,
+  "b": 817939,
+  "date": "",
+  "f": "srg-paper-11-10-2026-1016cmd303086261003-a617541e.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 07-06-2026 \u00b7 1015CMD303022260002",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 76,
+  "b": 696413,
+  "date": "",
+  "f": "srg-paper-07-06-2026-1015cmd303022260002-9c39aa5d.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 05-07-2026 \u00b7 1001CMD303021260008",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 80,
+  "b": 1022819,
+  "date": "",
+  "f": "srg-paper-05-07-2026-1001cmd303021260008-f1202e05.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 03-10-2026 \u00b7 1015CMD303022260019",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 73,
+  "b": 714603,
+  "date": "",
+  "f": "srg-paper-03-10-2026-1015cmd303022260019-79339315.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 19-04-2026 \u00b7 0000CMD303031250008",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 70,
+  "b": 790911,
+  "date": "",
+  "f": "srg-paper-19-04-2026-0000cmd303031250008-4a73d40d.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper Set Q \u00b7 26-04-2026 \u00b7 1001CMD303052250113",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 67,
+  "b": 763727,
+  "date": "",
+  "f": "srg-paper-set-q-26-04-2026-1001cmd303052250113-a96c69bf.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 26-04-2026 \u00b7 1001CMD303052250113",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 67,
+  "b": 764219,
+  "date": "",
+  "f": "srg-paper-26-04-2026-1001cmd303052250113-86f89302.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 06-09-2026 \u00b7 1016CMD303086260012",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 74,
+  "b": 724143,
+  "date": "",
+  "f": "srg-paper-06-09-2026-1016cmd303086260012-94d143fd.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 10-12-2026 \u00b7 2451CMD303031261006",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 74,
+  "b": 721771,
+  "date": "",
+  "f": "srg-paper-10-12-2026-2451cmd303031261006-3a595b2c.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 05-10-2026 \u00b7 2451CMD303031261002",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 69,
+  "b": 1970768,
+  "date": "",
+  "f": "srg-paper-05-10-2026-2451cmd303031261002-f1551763.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 14-09-2026 \u00b7 5001CMD303021260030",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 67,
+  "b": 1385135,
+  "date": "",
+  "f": "srg-paper-14-09-2026-5001cmd303021260030-f3f1575b.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 23-08-2026 \u00b7 5001CMD303021260019",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 67,
+  "b": 691529,
+  "date": "",
+  "f": "srg-paper-23-08-2026-5001cmd303021260019-27c85fa9.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 18-10-2026 \u00b7 1016CMD303086261018",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 76,
+  "b": 733778,
+  "date": "",
+  "f": "srg-paper-18-10-2026-1016cmd303086261018-389cb94e.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 13-12-2026 \u00b7 9610ZMD802892260013",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 93,
+  "b": 1109457,
+  "date": "",
+  "f": "srg-paper-13-12-2026-9610zmd802892260013-496edaef.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 02-12-2026 \u00b7 7101CMD303076261002",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 77,
+  "b": 667217,
+  "date": "",
+  "f": "srg-paper-02-12-2026-7101cmd303076261002-b5ef97e8.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 13-12-2026 \u00b7 1016CMD303585261008",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 87,
+  "b": 892985,
+  "date": "",
+  "f": "srg-paper-13-12-2026-1016cmd303585261008-efa8c82c.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 13-12-2026 \u00b7 1016CMD303086261029",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 75,
+  "b": 978081,
+  "date": "",
+  "f": "srg-paper-13-12-2026-1016cmd303086261029-785cabdb.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 13-12-2026 \u00b7 1016CMD303085261025",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 69,
+  "b": 742445,
+  "date": "",
+  "f": "srg-paper-13-12-2026-1016cmd303085261025-15efcce1.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 13-12-2026 \u00b7 1016CMD303085261024",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 69,
+  "b": 648430,
+  "date": "",
+  "f": "srg-paper-13-12-2026-1016cmd303085261024-72a04ab8.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 13-12-2026 \u00b7 1015CMD303051261016",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 79,
+  "b": 859650,
+  "date": "",
+  "f": "srg-paper-13-12-2026-1015cmd303051261016-1ad583b4.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 13-12-2026 \u00b7 1016CMD303086261030",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 72,
+  "b": 725539,
+  "date": "",
+  "f": "srg-paper-13-12-2026-1016cmd303086261030-900e6c7f.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 30-11-2026 \u00b7 1001CMD303029261016",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 77,
+  "b": 905677,
+  "date": "",
+  "f": "srg-paper-30-11-2026-1001cmd303029261016-6121e58b.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 27-09-2026 \u00b7 1001OMD303086261001",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 20,
+  "b": 598962,
+  "date": "",
+  "f": "srg-paper-27-09-2026-1001omd303086261001-33826768.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Paper \u00b7 29-04-2026 \u00b7 1001CMD303052250114",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 66,
+  "b": 743809,
+  "date": "",
+  "f": "srg-paper-29-04-2026-1001cmd303052250114-e0ffd92d.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Achiever DLP Phase-2 Minor Test 04 \u00b7 13-12-2026 \u00b7 0999DMD363167261005",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 78,
+  "b": 7591214,
+  "date": "",
+  "f": "achiever-dlp-phase-2-minor-test-04-13-12-2026-0999dmd363167261005-e6c5c988.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "SRG Nurture Test 03 \u00b7 23-08-2026 \u00b7 6001CMD30300226SRG03",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 2656805,
+  "date": "",
+  "f": "srg-nurture-test-03-23-08-2026-6001cmd30300226srg03-f9d7ad8c.pdf",
+  "sols": [],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 10-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 45,
+  "b": 2356866,
+  "date": "10-06-2026",
+  "f": "enthuse-online-major-10-06-2026-7ae7fb89.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-10-06-2026-solution-f4544413.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 11-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 44,
+  "b": 4661430,
+  "date": "11-06-2026",
+  "f": "enthuse-online-major-11-06-2026-bffdecf9.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-11-06-2026-solution-f8e46471.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 12-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 49,
+  "b": 5072341,
+  "date": "12-06-2026",
+  "f": "enthuse-online-major-12-06-2026-9652215c.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-12-06-2026-solution-b1c20908.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 13-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 46,
+  "b": 2011254,
+  "date": "13-06-2026",
+  "f": "enthuse-online-major-13-06-2026-a048d80d.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-13-06-2026-solution-81311238.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 15-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 46,
+  "b": 2725833,
+  "date": "15-06-2026",
+  "f": "enthuse-online-major-15-06-2026-fc7c4c86.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-15-06-2026-solution-4b088e3d.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 16-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 47,
+  "b": 4988671,
+  "date": "16-06-2026",
+  "f": "enthuse-online-major-16-06-2026-212accc5.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-16-06-2026-solution-797a3b9a.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 17-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 50,
+  "b": 4704683,
+  "date": "17-06-2026",
+  "f": "enthuse-online-major-17-06-2026-eba00abc.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-17-06-2026-solution-1820340f.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 20-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 44,
+  "b": 3279297,
+  "date": "20-05-2026",
+  "f": "enthuse-online-major-20-05-2026-57702a33.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-20-05-2026-solution-bbcf4264.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Online Major \u00b7 21-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 45,
+  "b": 3223237,
+  "date": "21-05-2026",
+  "f": "enthuse-online-major-21-05-2026-3a872627.pdf",
+  "sols": [
+   {
+    "f": "enthuse-online-major-21-05-2026-solution-814068a6.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 22-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 2866674,
+  "date": "22-05-2026",
+  "f": "reneet-major-final-22-05-2026-027a99e5.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-22-05-2026-answer-key-hints-71c43403.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 26-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 2937931,
+  "date": "26-05-2026",
+  "f": "reneet-major-final-26-05-2026-38c9e126.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-26-05-2026-answer-key-hints-2dd6bfb4.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 30-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 2398047,
+  "date": "30-05-2026",
+  "f": "reneet-major-final-30-05-2026-e210ffdd.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-30-05-2026-answer-key-hints-e29fe8fd.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 03-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 2687084,
+  "date": "03-06-2026",
+  "f": "reneet-major-final-03-06-2026-2dd223c0.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-03-06-2026-answer-key-hints-0d24e803.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 07-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 2989625,
+  "date": "07-06-2026",
+  "f": "reneet-major-final-07-06-2026-38e20fa8.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-07-06-2026-answer-key-hints-7cab0e59.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 11-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 32,
+  "b": 3242052,
+  "date": "11-06-2026",
+  "f": "reneet-major-final-11-06-2026-2235853d.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-11-06-2026-answer-key-hints-c2161660.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 14-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 2763049,
+  "date": "14-06-2026",
+  "f": "reneet-major-final-14-06-2026-168ec7f8.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-14-06-2026-answer-key-hints-d4658533.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Major Final \u00b7 16-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 28,
+  "b": 3022857,
+  "date": "16-06-2026",
+  "f": "reneet-major-final-16-06-2026-2cb545b6.pdf",
+  "sols": [
+   {
+    "f": "reneet-major-final-16-06-2026-answer-key-hints-893dc151.pdf",
+    "label": "Answer Key + Hints",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 03 \u00b7 26-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 54,
+  "b": 3072392,
+  "date": "26-05-2026",
+  "f": "reneet-test-03-26-05-2026-8ff943dc.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-03-26-05-2026-solution-44443817.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 04 \u00b7 27-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 58,
+  "b": 2308824,
+  "date": "27-05-2026",
+  "f": "reneet-test-04-27-05-2026-7fabd158.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-04-27-05-2026-solution-de6d6582.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 05 \u00b7 28-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 58,
+  "b": 6040631,
+  "date": "28-05-2026",
+  "f": "reneet-test-05-28-05-2026-52ea8aea.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-05-28-05-2026-solution-1d98e24e.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 06 \u00b7 29-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 55,
+  "b": 3165128,
+  "date": "29-05-2026",
+  "f": "reneet-test-06-29-05-2026-bbe7c0a1.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-06-29-05-2026-solution-23eb73d3.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 07 \u00b7 30-05-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 53,
+  "b": 4923423,
+  "date": "30-05-2026",
+  "f": "reneet-test-07-30-05-2026-2e7cab54.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-07-30-05-2026-solution-bbecdda7.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 08 \u00b7 01-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 55,
+  "b": 3038722,
+  "date": "01-06-2026",
+  "f": "reneet-test-08-01-06-2026-f3aadd11.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-08-01-06-2026-solution-f5e863b2.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 09 \u00b7 02-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 57,
+  "b": 3738254,
+  "date": "02-06-2026",
+  "f": "reneet-test-09-02-06-2026-ff161c4b.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-09-02-06-2026-solution-caa60fa3.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 10 \u00b7 03-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 54,
+  "b": 2980980,
+  "date": "03-06-2026",
+  "f": "reneet-test-10-03-06-2026-7ff77733.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-10-03-06-2026-solution-9d7b1def.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 11 \u00b7 04-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 51,
+  "b": 3788579,
+  "date": "04-06-2026",
+  "f": "reneet-test-11-04-06-2026-cc136e60.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-11-04-06-2026-solution-1021e534.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 12 \u00b7 05-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 55,
+  "b": 2484762,
+  "date": "05-06-2026",
+  "f": "reneet-test-12-05-06-2026-abd50ada.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-12-05-06-2026-solution-5df7b399.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 13 \u00b7 06-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 52,
+  "b": 4235848,
+  "date": "06-06-2026",
+  "f": "reneet-test-13-06-06-2026-88fe8cad.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-13-06-06-2026-solution-d4f36b65.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 14 \u00b7 08-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 52,
+  "b": 5451693,
+  "date": "08-06-2026",
+  "f": "reneet-test-14-08-06-2026-91ebb888.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-14-08-06-2026-solution-43d8a983.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test 15 \u00b7 09-06-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 53,
+  "b": 4898545,
+  "date": "09-06-2026",
+  "f": "reneet-test-15-09-06-2026-f24989c6.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-15-09-06-2026-solution-9f7de17c.pdf",
+    "label": "Solution",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test RN1 \u00b7 15-05-2026 \u00b7 7501CMD303021250056",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 21,
+  "b": 2331742,
+  "date": "",
+  "f": "reneet-test-rn1-15-05-2026-7501cmd303021250056-8b2045f6.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-rn1-15-05-2026-7501cmd303021250056-answer-key-ca3fc4c3.pdf",
+    "label": "Answer Key",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "ReNEET Test RN2 \u00b7 17-05-2026 \u00b7 7501CMD303021250057",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "S",
+  "p": 24,
+  "b": 2610071,
+  "date": "",
+  "f": "reneet-test-rn2-17-05-2026-7501cmd303021250057-9a10c600.pdf",
+  "sols": [
+   {
+    "f": "reneet-test-rn2-17-05-2026-7501cmd303021250057-paper-solutions-10c2bedf.pdf",
+    "label": "Paper + Solutions",
+    "h": "a"
+   }
+  ],
+  "tierColor": "#F04FCB",
+  "h": "a"
+ },
+ {
+  "t": "PowerPrep Set 05 NEET 2027",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "A",
+  "p": 23,
+  "b": 1766265,
+  "date": "",
+  "f": "powerprep-set-05-neet-2027-a3fcf37e.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "PowerPrep Set 06 NEET 2027",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "A",
+  "p": 28,
+  "b": 2993964,
+  "date": "",
+  "f": "powerprep-set-06-neet-2027-1e9d2e21.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "PowerPrep Set 07 NEET 2027",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "paper",
+  "klabel": "PAPER",
+  "tier": "A",
+  "p": 27,
+  "b": 3020393,
+  "date": "",
+  "f": "powerprep-set-07-neet-2027-9d404960.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "SRG ReNEET Major Test Plan 2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 2,
+  "b": 581437,
+  "date": "",
+  "f": "srg-reneet-major-test-plan-2026-a912c3f3.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "Enthusiast Online Test Series Schedule 2026-27",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 10,
+  "b": 989661,
+  "date": "",
+  "f": "enthusiast-online-test-series-schedule-2026-27-a732c3d4.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "DLP Major Schedule & Syllabus 2027",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 3,
+  "b": 2682561,
+  "date": "",
+  "f": "dlp-major-schedule-syllabus-2027-6f0458de.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "SRG Fun Test 2B Notice MAAT \u00b7 11-10-2026",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 1,
+  "b": 207959,
+  "date": "",
+  "f": "srg-fun-test-2b-notice-maat-11-10-2026-0c4ccb46.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "Leader DLP Schedule 2026-27",
+  "s": "leader",
+  "sname": "Leader",
+  "sshort": "Leader",
+  "scolor": "#E47E35",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 5,
+  "b": 170717,
+  "date": "",
+  "f": "leader-dlp-schedule-2026-27-db3cf13b.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "SRG Enthusiast Test Planner 2026-27",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 1,
+  "b": 374298,
+  "date": "",
+  "f": "srg-enthusiast-test-planner-2026-27-6a0b47d7.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
+ },
+ {
+  "t": "Enthuse Major Test Plan 2026-27",
+  "s": "srg",
+  "sname": "SRG",
+  "sshort": "SRG",
+  "scolor": "#F04FCB",
+  "k": "bank",
+  "klabel": "BANK / RESOURCE",
+  "tier": "A",
+  "p": 2,
+  "b": 703032,
+  "date": "",
+  "f": "enthuse-major-test-plan-2026-27-fd5c8214.pdf",
+  "sols": [],
+  "tierColor": "#493EA4",
+  "h": "a"
  }
 ]
